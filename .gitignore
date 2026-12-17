@@ -1,0 +1,33 @@
+# Local outputs, raw data and checkpoints
+/data/
+/expected/
+/models.json
+/results/
+/inputs/
+/models/
+/dist/
+*.parquet
+*.tar.bz2
+*.safetensors
+*.pt
+*.pth
+*.log
+*.zip
+*.pdf
+*.aux
+
+# Local secrets, caches and editor state
+.env
+.env.*
+.ssh/
+*.pem
+*.key
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

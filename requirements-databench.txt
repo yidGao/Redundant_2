@@ -1,0 +1,2 @@
+# Optional, only for restoring original DataBench parquet inputs.
+pyarrow==17.0.0
